@@ -3,7 +3,7 @@
 **Housing affordability in Edmonton vs. Calgary, Toronto and Vancouver, 2015–2024**
 MySQL analysis + Power BI dashboard, built on public data from Statistics Canada, CMHC and CREA.
 
-![Dashboard](powerbi/dashboard.png)
+![Dashboard](powerbi_dashboard.png)
 
 ## Key findings
 
